@@ -1,4 +1,5 @@
-## Install Docker on Linux
+# Install
+### Install Docker on Linux  
 
 >      sudo apt-get update
 >      sudo apt-get install curl 
